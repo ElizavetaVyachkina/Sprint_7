@@ -33,7 +33,7 @@ class TestLoginCourier:
         original_body, _, _ = courier
         test_body = original_body.copy()
         test_body[field] = new_value
-        response = (CourierMethods.login_courier(test_body)) 
+        response = CourierMethods.login_courier(test_body)
         with allure.step('Проверить статус код 404'): 
             assert response.status_code == 404 
         with allure.step('Проверить сообщение ошибки'): 
